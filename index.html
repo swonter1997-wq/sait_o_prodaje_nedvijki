@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ключ — подбор проверенной недвижимости в Москве и области. Квартиры, дома и новостройки с экспертным сопровождением.">
+  <title>Ключ — недвижимость для жизни</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Prata&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#18332D',
+            forest: '#1F5246',
+            moss: '#DDE7DF',
+            sand: '#F4F1E9',
+            cream: '#FBFAF6',
+            clay: '#B96F45',
+            line: '#D7DAD3'
+          },
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+            display: ['Prata', 'serif']
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(24, 51, 45, 0.10)',
+            card: '0 12px 30px rgba(24, 51, 45, 0.08)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background: #fbfaf6; }
+    ::selection { background: #1f5246; color: #fff; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    dialog::backdrop { background: rgba(11, 28, 24, .7); backdrop-filter: blur(3px); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body class="font-sans text-ink antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-white focus:px-5 focus:py-3 focus:shadow-soft">Перейти к содержимому</a>
+
+  <header class="sticky top-0 z-50 border-b border-line/80 bg-cream/95 backdrop-blur">
+    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <a href="#" class="flex min-h-11 items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest focus-visible:ring-offset-4" aria-label="Ключ — на главную">
+        <span class="grid h-10 w-10 place-items-center bg-forest text-white" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="h-6 w-6 fill-none stroke-current" stroke-width="1.8"><path d="M3 11.5 12 4l9 7.5M5.5 10v9h13v-9M9.5 19v-5h5v5"/></svg>
+        </span>
+        <span class="font-display text-2xl tracking-tight">Ключ</span>
+      </a>
+
+      <nav class="hidden items-center gap-8 text-sm font-semibold lg:flex" aria-label="Основная навигация">
+        <a class="transition-colors hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest" href="#catalog">Объекты</a>
+        <a class="transition-colors hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest" href="#services">Услуги</a>
+        <a class="transition-colors hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest" href="#about">О компании</a>
+        <a class="transition-colors hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest" href="#contact">Контакты</a>
+      </nav>
+
+      <div class="hidden items-center gap-5 lg:flex">
+        <a href="tel:+74951234567" class="text-sm font-bold transition-colors hover:text-clay">+7 495 123-45-67</a>
+        <a href="#contact" class="inline-flex min-h-11 items-center justify-center bg-forest px-5 text-sm font-bold text-white transition-colors hover:bg-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay focus-visible:ring-offset-2">Подобрать объект</a>
+      </div>
+
+      <button id="menuButton" class="grid h-11 w-11 place-items-center border border-line lg:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню">
+        <svg id="menuIcon" viewBox="0 0 24 24" class="h-6 w-6 fill-none stroke-current" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <nav id="mobileMenu" class="hidden border-t border-line bg-cream px-4 py-5 lg:hidden" aria-label="Мобильная навигация">
+      <div class="mx-auto flex max-w-7xl flex-col gap-1">
+        <a class="min-h-12 px-3 py-3 font-semibold hover:bg-moss" href="#catalog">Объекты</a>
+        <a class="min-h-12 px-3 py-3 font-semibold hover:bg-moss" href="#services">Услуги</a>
+        <a class="min-h-12 px-3 py-3 font-semibold hover:bg-moss" href="#about">О компании</a>
+        <a class="min-h-12 px-3 py-3 font-semibold hover:bg-moss" href="#contact">Контакты</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="relative overflow-hidden bg-sand">
+      <div class="mx-auto grid min-h-[720px] max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-[1.05fr_.95fr] lg:px-8 lg:py-24">
+        <div class="relative z-10">
+          <p class="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-forest"><span class="h-px w-10 bg-clay"></span>Недвижимость без компромиссов</p>
+          <h1 class="max-w-3xl font-display text-[clamp(3rem,7vw,6.8rem)] leading-[1.02] tracking-[-0.04em]">Место, которое станет вашим</h1>
+          <p class="mt-7 max-w-xl text-base leading-7 text-ink/75 md:text-lg">Подбираем квартиры и дома, в которые хочется возвращаться. Проверяем документы, ведём переговоры и остаёмся рядом до получения ключей.</p>
+
+          <form id="heroSearch" class="mt-10 grid max-w-3xl gap-px bg-line p-px shadow-soft sm:grid-cols-[1.2fr_1fr_auto]" aria-label="Быстрый поиск недвижимости">
+            <label class="bg-white px-5 py-3">
+              <span class="block text-xs font-bold uppercase tracking-wider text-ink/55">Где ищете</span>
+              <select id="heroLocation" class="mt-1 min-h-8 w-full bg-transparent text-base font-semibold outline-none" aria-label="Район поиска">
+                <option value="all">Москва и область</option>
+                <option value="ЦАО">Центр Москвы</option>
+                <option value="ЗАО">Запад Москвы</option>
+                <option value="Область">Московская область</option>
+              </select>
+            </label>
+            <label class="bg-white px-5 py-3">
+              <span class="block text-xs font-bold uppercase tracking-wider text-ink/55">Тип объекта</span>
+              <select id="heroType" class="mt-1 min-h-8 w-full bg-transparent text-base font-semibold outline-none" aria-label="Тип недвижимости">
+                <option value="all">Любой</option>
+                <option value="apartment">Квартира</option>
+                <option value="house">Дом</option>
+                <option value="penthouse">Пентхаус</option>
+              </select>
+            </label>
+            <button class="min-h-16 bg-clay px-7 font-bold text-white transition-colors hover:bg-[#9f5934] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-inset" type="submit">Найти</button>
+          </form>
+
+          <div class="mt-10 flex flex-wrap gap-x-10 gap-y-5" aria-label="Показатели компании">
+            <div><strong class="block font-display text-3xl">840+</strong><span class="text-sm text-ink/60">проверенных объектов</span></div>
+            <div><strong class="block font-display text-3xl">12 лет</strong><span class="text-sm text-ink/60">на рынке Москвы</span></div>
+            <div><strong class="block font-display text-3xl">4,9</strong><span class="text-sm text-ink/60">оценка клиентов</span></div>
+          </div>
+        </div>
+
+        <div class="relative min-h-[430px] lg:min-h-[590px]">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85" alt="Светлая гостиная современной квартиры с панорамными окнами" width="1200" height="1500" class="absolute inset-0 h-full w-full object-cover" fetchpriority="high">
+          <div class="absolute bottom-5 left-5 right-5 bg-white p-5 shadow-card sm:left-auto sm:w-72">
+            <p class="text-xs font-bold uppercase tracking-wider text-clay">Выбор недели</p>
+            <p class="mt-2 font-display text-xl">Квартира у Патриарших</p>
+            <p class="mt-1 text-sm text-ink/60">126 м² · 3 спальни · 185 млн ₽</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="py-20 md:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">Актуальные предложения</p>
+            <h2 class="mt-4 max-w-2xl font-display text-4xl tracking-tight sm:text-5xl">Недвижимость, отобранная экспертами</h2>
+          </div>
+          <p class="max-w-md text-sm leading-6 text-ink/65">Каждый объект прошёл юридическую проверку. Цены и статус обновлены сегодня.</p>
+        </div>
+
+        <div class="mt-10 grid gap-4 border-y border-line py-5 md:grid-cols-4">
+          <label>
+            <span class="mb-2 block text-xs font-bold uppercase tracking-wider text-ink/55">Тип</span>
+            <select id="filterType" class="min-h-12 w-full border border-line bg-white px-4 outline-none focus-visible:ring-2 focus-visible:ring-forest">
+              <option value="all">Все объекты</option><option value="apartment">Квартиры</option><option value="house">Дома</option><option value="penthouse">Пентхаусы</option>
+            </select>
+          </label>
+          <label>
+            <span class="mb-2 block text-xs font-bold uppercase tracking-wider text-ink/55">Цена до</span>
+            <select id="filterPrice" class="min-h-12 w-full border border-line bg-white px-4 outline-none focus-visible:ring-2 focus-visible:ring-forest">
+              <option value="999">Любая цена</option><option value="50">50 млн ₽</option><option value="100">100 млн ₽</option><option value="200">200 млн ₽</option>
+            </select>
+          </label>
+          <label>
+            <span class="mb-2 block text-xs font-bold uppercase tracking-wider text-ink/55">Спальни</span>
+            <select id="filterRooms" class="min-h-12 w-full border border-line bg-white px-4 outline-none focus-visible:ring-2 focus-visible:ring-forest">
+              <option value="0">Не важно</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option>
+            </select>
+          </label>
+          <div class="flex items-end gap-2">
+            <button id="applyFilters" type="button" class="min-h-12 flex-1 bg-forest px-5 font-bold text-white transition-colors hover:bg-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay">Показать</button>
+            <button id="resetFilters" type="button" class="grid h-12 w-12 place-items-center border border-line bg-white transition-colors hover:bg-moss focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest" aria-label="Сбросить фильтры" title="Сбросить фильтры">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 fill-none stroke-current" stroke-width="1.8"><path d="M4 4v6h6M20 20v-6h-6M5.6 15A7 7 0 0 0 18 17.5M18.4 9A7 7 0 0 0 6 6.5"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-5 flex items-center justify-between">
+          <p id="resultCount" class="text-sm font-semibold" aria-live="polite">Найдено 6 объектов</p>
+          <button id="showFavorites" type="button" class="flex min-h-11 items-center gap-2 text-sm font-bold text-forest hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest" aria-pressed="false">
+            <svg viewBox="0 0 24 24" class="h-5 w-5 fill-none stroke-current" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg>
+            Только избранное
+          </button>
+        </div>
+
+        <div id="propertyGrid" class="mt-8 grid gap-7 md:grid-cols-2 xl:grid-cols-3">
+          <article class="property-card group" data-id="1" data-type="apartment" data-price="48" data-rooms="2" data-location="ЗАО">
+            <div class="relative aspect-[4/3] overflow-hidden bg-moss">
+              <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80" alt="Современная гостиная квартиры в жилом комплексе Река" width="900" height="675" loading="lazy" class="h-full w-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-[1.03]">
+              <span class="absolute left-4 top-4 bg-white px-3 py-2 text-xs font-bold uppercase tracking-wider">Новинка</span>
+              <button class="favorite absolute right-4 top-4 grid h-11 w-11 place-items-center bg-white text-ink shadow-card transition-colors hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button" aria-label="Добавить квартиру в ЖК Река в избранное" aria-pressed="false">
+                <svg viewBox="0 0 24 24" class="h-5 w-5 fill-none stroke-current" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg>
+              </button>
+            </div>
+            <div class="border-x border-b border-line bg-white p-5">
+              <div class="flex items-start justify-between gap-4"><div><p class="text-sm text-ink/55">Москва, Раменки</p><h3 class="mt-1 font-display text-2xl">ЖК «Река»</h3></div><strong class="whitespace-nowrap text-lg">48 млн ₽</strong></div>
+              <div class="mt-5 flex gap-5 border-t border-line pt-4 text-sm text-ink/70"><span>78 м²</span><span>2 спальни</span><span>8 / 12 этаж</span></div>
+              <button class="details mt-5 min-h-11 w-full border border-forest px-4 font-bold text-forest transition-colors hover:bg-forest hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button">Смотреть объект</button>
+            </div>
+          </article>
+
+          <article class="property-card group" data-id="2" data-type="house" data-price="92" data-rooms="4" data-location="Область">
+            <div class="relative aspect-[4/3] overflow-hidden bg-moss">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Современный загородный дом с панорамным остеклением" width="900" height="675" loading="lazy" class="h-full w-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-[1.03]">
+              <span class="absolute left-4 top-4 bg-forest px-3 py-2 text-xs font-bold uppercase tracking-wider text-white">Эксклюзив</span>
+              <button class="favorite absolute right-4 top-4 grid h-11 w-11 place-items-center bg-white text-ink shadow-card transition-colors hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button" aria-label="Добавить дом в Барвихе в избранное" aria-pressed="false"><svg viewBox="0 0 24 24" class="h-5 w-5 fill-none stroke-current" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button>
+            </div>
+            <div class="border-x border-b border-line bg-white p-5">
+              <div class="flex items-start justify-between gap-4"><div><p class="text-sm text-ink/55">МО, Барвиха</p><h3 class="mt-1 font-display text-2xl">Дом «Сосны»</h3></div><strong class="whitespace-nowrap text-lg">92 млн ₽</strong></div>
+              <div class="mt-5 flex gap-5 border-t border-line pt-4 text-sm text-ink/70"><span>284 м²</span><span>4 спальни</span><span>12 соток</span></div>
+              <button class="details mt-5 min-h-11 w-full border border-forest px-4 font-bold text-forest transition-colors hover:bg-forest hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button">Смотреть объект</button>
+            </div>
+          </article>
+
+          <article class="property-card group" data-id="3" data-type="penthouse" data-price="185" data-rooms="3" data-location="ЦАО">
+            <div class="relative aspect-[4/3] overflow-hidden bg-moss">
+              <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=80" alt="Интерьер пентхауса с панорамными окнами" width="900" height="675" loading="lazy" class="h-full w-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-[1.03]">
+              <button class="favorite absolute right-4 top-4 grid h-11 w-11 place-items-center bg-white text-ink shadow-card transition-colors hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button" aria-label="Добавить пентхаус на Патриарших в избранное" aria-pressed="false"><svg viewBox="0 0 24 24" class="h-5 w-5 fill-none stroke-current" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button>
+            </div>
+            <div class="border-x border-b border-line bg-white p-5">
+              <div class="flex items-start justify-between gap-4"><div><p class="text-sm text-ink/55">Москва, Пресненский</p><h3 class="mt-1 font-display text-2xl">Патриаршие</h3></div><strong class="whitespace-nowrap text-lg">185 млн ₽</strong></div>
+              <div class="mt-5 flex gap-5 border-t border-line pt-4 text-sm text-ink/70"><span>126 м²</span><span>3 спальни</span><span>Терраса</span></div>
+              <button class="details mt-5 min-h-11 w-full border border-forest px-4 font-bold text-forest transition-colors hover:bg-forest hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button">Смотреть объект</button>
+            </div>
+          </article>
+
+          <article class="property-card group" data-id="4" data-type="apartment" data-price="38" data-rooms="1" data-location="ЦАО">
+            <div class="relative aspect-[4/3] overflow-hidden bg-moss">
+              <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Минималистичная квартира с деревянными деталями" width="900" height="675" loading="lazy" class="h-full w-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-[1.03]">
+              <button class="favorite absolute right-4 top-4 grid h-11 w-11 place-items-center bg-white text-ink shadow-card transition-colors hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button" aria-label="Добавить квартиру на Чистых прудах в избранное" aria-pressed="false"><svg viewBox="0 0 24 24" class="h-5 w-5 fill-none stroke-current" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button>
+            </div>
+            <div class="border-x border-b border-line bg-white p-5">
+              <div class="flex items-start justify-between gap-4"><div><p class="text-sm text-ink/55">Москва, Басманный</p><h3 class="mt-1 font-display text-2xl">Чистые пруды</h3></div><strong class="whitespace-nowrap text-lg">38 млн ₽</strong></div>
+              <div class="mt-5 flex gap-5 border-t border-line pt-4 text-sm text-ink/70"><span>52 м²</span><span>1 спальня</span><span>4 / 7 этаж</span></div>
+              <button class="details mt-5 min-h-11 w-full border border-forest px-4 font-bold text-forest transition-colors hover:bg-forest hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button">Смотреть объект</button>
+            </div>
+          </article>
+
+          <article class="property-card group" data-id="5" data-type="house" data-price="64" data-rooms="3" data-location="Область">
+            <div class="relative aspect-[4/3] overflow-hidden bg-moss">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80" alt="Загородный дом с просторной террасой" width="900" height="675" loading="lazy" class="h-full w-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-[1.03]">
+              <span class="absolute left-4 top-4 bg-white px-3 py-2 text-xs font-bold uppercase tracking-wider">С отделкой</span>
+              <button class="favorite absolute right-4 top-4 grid h-11 w-11 place-items-center bg-white text-ink shadow-card transition-colors hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button" aria-label="Добавить дом Новая Рига в избранное" aria-pressed="false"><svg viewBox="0 0 24 24" class="h-5 w-5 fill-none stroke-current" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button>
+            </div>
+            <div class="border-x border-b border-line bg-white p-5">
+              <div class="flex items-start justify-between gap-4"><div><p class="text-sm text-ink/55">МО, Новая Рига</p><h3 class="mt-1 font-display text-2xl">Дом «Тихий лес»</h3></div><strong class="whitespace-nowrap text-lg">64 млн ₽</strong></div>
+              <div class="mt-5 flex gap-5 border-t border-line pt-4 text-sm text-ink/70"><span>210 м²</span><span>3 спальни</span><span>10 соток</span></div>
+              <button class="details mt-5 min-h-11 w-full border border-forest px-4 font-bold text-forest transition-colors hover:bg-forest hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button">Смотреть объект</button>
+            </div>
+          </article>
+
+          <article class="property-card group" data-id="6" data-type="apartment" data-price="76" data-rooms="2" data-location="ЦАО">
+            <div class="relative aspect-[4/3] overflow-hidden bg-moss">
+              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Просторная квартира с дизайнерским интерьером" width="900" height="675" loading="lazy" class="h-full w-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-[1.03]">
+              <button class="favorite absolute right-4 top-4 grid h-11 w-11 place-items-center bg-white text-ink shadow-card transition-colors hover:text-clay focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button" aria-label="Добавить квартиру в ЖК Садовые кварталы в избранное" aria-pressed="false"><svg viewBox="0 0 24 24" class="h-5 w-5 fill-none stroke-current" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button>
+            </div>
+            <div class="border-x border-b border-line bg-white p-5">
+              <div class="flex items-start justify-between gap-4"><div><p class="text-sm text-ink/55">Москва, Хамовники</p><h3 class="mt-1 font-display text-2xl">Садовые кварталы</h3></div><strong class="whitespace-nowrap text-lg">76 млн ₽</strong></div>
+              <div class="mt-5 flex gap-5 border-t border-line pt-4 text-sm text-ink/70"><span>91 м²</span><span>2 спальни</span><span>6 / 14 этаж</span></div>
+              <button class="details mt-5 min-h-11 w-full border border-forest px-4 font-bold text-forest transition-colors hover:bg-forest hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay" type="button">Смотреть объект</button>
+            </div>
+          </article>
+        </div>
+
+        <div id="emptyState" class="mt-8 hidden border border-line bg-sand px-6 py-14 text-center">
+          <svg viewBox="0 0 24 24" class="mx-auto h-10 w-10 fill-none stroke-forest" stroke-width="1.5"><path d="m3 11 9-7 9 7M5 10v10h14V10M9 20v-6h6v6"/></svg>
+          <h3 class="mt-4 font-display text-2xl">Подходящих объектов пока нет</h3>
+          <p class="mx-auto mt-2 max-w-md text-sm text-ink/65">Измените параметры или оставьте заявку — мы найдём варианты из закрытой базы.</p>
+          <button id="emptyReset" class="mt-5 min-h-11 bg-forest px-6 font-bold text-white hover:bg-ink" type="button">Сбросить фильтры</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-ink py-20 text-white md:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-12 lg:grid-cols-[.85fr_1.15fr] lg:gap-20">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#E2A47D]">Как мы работаем</p>
+            <h2 class="mt-4 font-display text-4xl leading-tight sm:text-5xl">Всё сложное берём на себя</h2>
+            <p class="mt-6 max-w-md leading-7 text-white/65">Один эксперт отвечает за весь путь — от первой встречи до передачи ключей.</p>
+          </div>
+          <ol class="grid gap-px bg-white/15 sm:grid-cols-2">
+            <li class="bg-ink p-7"><span class="font-display text-3xl text-[#E2A47D]">01</span><h3 class="mt-8 text-xl font-bold">Узнаём ваши приоритеты</h3><p class="mt-3 text-sm leading-6 text-white/60">Фиксируем бюджет, районы, сценарии жизни и важные детали.</p></li>
+            <li class="bg-ink p-7"><span class="font-display text-3xl text-[#E2A47D]">02</span><h3 class="mt-8 text-xl font-bold">Отбираем лучшее</h3><p class="mt-3 text-sm leading-6 text-white/60">Показываем только релевантные объекты, включая закрытые продажи.</p></li>
+            <li class="bg-ink p-7"><span class="font-display text-3xl text-[#E2A47D]">03</span><h3 class="mt-8 text-xl font-bold">Проверяем и торгуемся</h3><p class="mt-3 text-sm leading-6 text-white/60">Проводим юридический аудит и добиваемся лучших условий.</p></li>
+            <li class="bg-ink p-7"><span class="font-display text-3xl text-[#E2A47D]">04</span><h3 class="mt-8 text-xl font-bold">Сопровождаем сделку</h3><p class="mt-3 text-sm leading-6 text-white/60">Готовим документы, контролируем расчёты и передачу объекта.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-20 md:py-28">
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:items-center lg:px-8">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1000&q=80" alt="Эксперт по недвижимости обсуждает документы с клиентами" width="1000" height="800" loading="lazy" class="aspect-[5/4] w-full object-cover">
+          <div class="absolute -bottom-6 right-4 max-w-xs bg-clay p-6 text-white sm:right-8"><p class="font-display text-3xl">97%</p><p class="mt-1 text-sm leading-6 text-white/80">клиентов рекомендуют нас друзьям и возвращаются снова</p></div>
+        </div>
+        <div class="pt-7 lg:pl-10 lg:pt-0">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">О компании</p>
+          <h2 class="mt-4 font-display text-4xl leading-tight sm:text-5xl">Не продаём квадратные метры. Находим ваше место.</h2>
+          <p class="mt-6 leading-7 text-ink/70">«Ключ» — команда брокеров, юристов и аналитиков с опытом в жилой недвижимости Москвы. Мы работаем на стороне покупателя и честно говорим не только о плюсах, но и о рисках.</p>
+          <blockquote class="mt-8 border-l-2 border-clay pl-6 font-display text-2xl leading-relaxed">«Хорошая сделка начинается не с просмотра, а с правильного вопроса: как вы хотите жить?»</blockquote>
+          <p class="mt-4 pl-6 text-sm font-bold">Анна Воронова, управляющий партнёр</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="bg-moss py-20 md:py-28">
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[.9fr_1.1fr] lg:gap-20 lg:px-8">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">Персональный подбор</p>
+          <h2 class="mt-4 font-display text-4xl leading-tight sm:text-5xl">Расскажите, что вы ищете</h2>
+          <p class="mt-6 max-w-md leading-7 text-ink/70">Эксперт позвонит в течение 15 минут, уточнит детали и подготовит первую подборку к завтрашнему дню.</p>
+          <div class="mt-10 space-y-5 text-sm">
+            <p class="flex items-center gap-4"><span class="grid h-10 w-10 place-items-center border border-forest/25"><svg viewBox="0 0 24 24" class="h-5 w-5 fill-none stroke-current" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4 12.8 12.8 0 0 0 2.8.7 2 2 0 0 1 1.7 2Z"/></svg></span><a class="font-bold hover:text-clay" href="tel:+74951234567">+7 495 123-45-67</a></p>
+            <p class="flex items-center gap-4"><span class="grid h-10 w-10 place-items-center border border-forest/25"><svg viewBox="0 0 24 24" class="h-5 w-5 fill-none stroke-current" stroke-width="1.8"><path d="M4 4h16v16H4zM4 6l8 6 8-6"/></svg></span><a class="font-bold hover:text-clay" href="mailto:hello@kluch.ru">hello@kluch.ru</a></p>
+          </div>
+        </div>
+
+        <form id="contactForm" class="bg-white p-6 shadow-soft sm:p-9" novalidate>
+          <div id="formStatus" class="mb-5 hidden border px-4 py-3 text-sm" role="status" aria-live="polite"></div>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <label class="block"><span class="mb-2 block text-sm font-bold">Ваше имя <span class="text-clay" aria-hidden="true">*</span></span><input id="name" name="name" autocomplete="name" required class="min-h-12 w-full border border-line px-4 outline-none transition-colors focus-visible:border-forest focus-visible:ring-2 focus-visible:ring-forest/30" type="text" placeholder="Как к вам обращаться"><span id="nameError" class="mt-1 hidden text-sm text-red-700" role="alert">Введите ваше имя</span></label>
+            <label class="block"><span class="mb-2 block text-sm font-bold">Телефон <span class="text-clay" aria-hidden="true">*</span></span><input id="phone" name="phone" autocomplete="tel" required class="min-h-12 w-full border border-line px-4 outline-none transition-colors focus-visible:border-forest focus-visible:ring-2 focus-visible:ring-forest/30" type="tel" placeholder="+7 999 000-00-00"><span id="phoneError" class="mt-1 hidden text-sm text-red-700" role="alert">Введите корректный номер телефона</span></label>
+          </div>
+          <label class="mt-5 block"><span class="mb-2 block text-sm font-bold">Что вас интересует</span><select name="interest" class="min-h-12 w-full border border-line bg-white px-4 outline-none focus-visible:ring-2 focus-visible:ring-forest"><option>Покупка квартиры</option><option>Покупка дома</option><option>Продажа недвижимости</option><option>Инвестиционная недвижимость</option></select></label>
+          <label class="mt-5 block"><span class="mb-2 block text-sm font-bold">Комментарий</span><textarea name="message" rows="4" class="w-full resize-y border border-line px-4 py-3 outline-none focus-visible:ring-2 focus-visible:ring-forest" placeholder="Район, бюджет, сроки и другие пожелания"></textarea></label>
+          <label class="mt-5 flex items-start gap-3 text-sm leading-6 text-ink/65"><input id="consent" class="mt-1 h-5 w-5 accent-forest" type="checkbox" required><span>Я согласен на обработку персональных данных <span class="text-clay" aria-hidden="true">*</span></span></label>
+          <span id="consentError" class="mt-1 hidden text-sm text-red-700" role="alert">Необходимо ваше согласие</span>
+          <button id="submitButton" class="mt-7 min-h-12 w-full bg-forest px-6 font-bold text-white transition-colors hover:bg-ink disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay focus-visible:ring-offset-2" type="submit">Получить подборку</button>
+          <p class="mt-4 text-center text-xs leading-5 text-ink/50">Никакого спама — только звонок специалиста по вашей заявке.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-cream py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-8 border-b border-line pb-10 md:grid-cols-[1.2fr_1fr_1fr]">
+        <div><a href="#" class="font-display text-3xl">Ключ</a><p class="mt-4 max-w-sm text-sm leading-6 text-ink/60">Проверенная жилая недвижимость Москвы и области с персональным сопровождением.</p></div>
+        <div><p class="text-sm font-bold">Навигация</p><div class="mt-4 grid gap-3 text-sm text-ink/60"><a class="hover:text-clay" href="#catalog">Объекты</a><a class="hover:text-clay" href="#services">Услуги</a><a class="hover:text-clay" href="#about">О компании</a></div></div>
+        <div><p class="text-sm font-bold">Офис</p><p class="mt-4 text-sm leading-6 text-ink/60">Москва, Большая Никитская, 24<br>Ежедневно, 9:00–21:00</p></div>
+      </div>
+      <div class="flex flex-col justify-between gap-4 pt-6 text-xs text-ink/50 sm:flex-row"><p>© 2026 «Ключ». Демонстрационный проект.</p><div class="flex gap-5"><a class="hover:text-ink" href="#">Политика конфиденциальности</a><a class="hover:text-ink" href="#">Правовая информация</a></div></div>
+    </div>
+  </footer>
+
+  <dialog id="propertyDialog" class="m-auto max-h-[90vh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto bg-white p-0 text-ink shadow-soft">
+    <div class="relative">
+      <button id="closeDialog" class="absolute right-4 top-4 z-10 grid h-11 w-11 place-items-center bg-white shadow-card hover:bg-sand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest" type="button" aria-label="Закрыть карточку объекта"><svg viewBox="0 0 24 24" class="h-6 w-6 fill-none stroke-current" stroke-width="1.8"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      <img id="dialogImage" src="" alt="" width="1000" height="650" class="aspect-[16/9] w-full object-cover">
+      <div class="p-6 sm:p-8">
+        <p id="dialogLocation" class="text-sm text-ink/55"></p>
+        <div class="mt-2 flex flex-col justify-between gap-2 sm:flex-row sm:items-end"><h2 id="dialogTitle" class="font-display text-3xl sm:text-4xl"></h2><strong id="dialogPrice" class="text-xl"></strong></div>
+        <p id="dialogFacts" class="mt-5 border-y border-line py-4 text-sm text-ink/70"></p>
+        <p class="mt-5 leading-7 text-ink/70">Продуманная планировка, качественная отделка и спокойное окружение. Объект проверен юристами и готов к просмотру.</p>
+        <a id="dialogCta" href="#contact" class="mt-7 inline-flex min-h-12 w-full items-center justify-center bg-forest px-6 font-bold text-white hover:bg-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay">Записаться на просмотр</a>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="pointer-events-none fixed bottom-5 left-1/2 z-[100] hidden -translate-x-1/2 bg-ink px-5 py-3 text-sm font-semibold text-white shadow-soft" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
